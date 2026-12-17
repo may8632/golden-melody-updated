@@ -7,7 +7,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(({command, isPreview}) => {
   const base =
     command === 'build' || isPreview
-      ? process.env.VITE_BASE_PATH || '/golden-melody/'
+      ? process.env.VITE_BASE_PATH || '/golden-melody-updated/'
       : '/';
 
   return {
