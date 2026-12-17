@@ -1,0 +1,8 @@
+{
+  "name": "Remix Golden Melody Pavilion",
+  "description": "An interactive 3D music guessing game for seniors celebrating 1960s to 1990s Chinese oldies, Singaporean classics, and Hong Kong Cantopop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
