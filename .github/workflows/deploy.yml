@@ -35,7 +35,7 @@ jobs:
 
       - name: Build production bundle
         env:
-          VITE_BASE_PATH: /golden-melody/
+          VITE_BASE_PATH: /golden-melody-updated/
         run: bun run build
 
       - name: Upload Pages artifact
